@@ -1,0 +1,353 @@
+:root {
+    --primary-color: rgb(43, 43, 225);
+    --padding-page: .5rem 1rem;
+}
+
+body {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+    line-height: 1.5rem;
+}
+
+/* .layout-page {
+    padding: var(--padding-page);
+} */
+
+.header {
+    background-color: white;
+    border-bottom: 1px solid rgba(0,0,0,.1);
+}
+
+
+.container-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--padding-page);
+}
+
+.title-page-mobile {
+    font-family: "Sekuya", sans-serif;
+    font-size: 1rem;
+    margin: 0;
+    color: var(--primary-color);
+}
+
+.user-settings-mobile i {
+    margin-right: 1rem;
+    color: black;
+    font-size: .7rem;
+}
+
+.user-settings {
+    display: none;
+}
+
+.perfil {
+    display: none;
+}
+
+.content-nav1 .title-page {
+    display: none;
+}
+
+.menu {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: .8rem;
+    background: linear-gradient(rgba(55, 55, 55, 0.874), black);
+    padding: .1rem;
+    flex-wrap: wrap;
+    margin-top: 0;
+}
+
+.menu li a i {
+    display: none;
+}
+
+.menu-item a {
+    color: white;
+    text-decoration: none;
+    box-sizing: border-box;
+    display: inline-block;
+    width: 100%;
+    font-size: .7rem;
+    transition: color .3s;
+}
+
+.menu-item a:hover {
+    color: var(--primary-color);
+}
+
+.content-nav2 {
+    display: none;
+}
+
+.informs {
+    display: flex;
+    flex-direction: column;
+    align-items:center ;
+    margin-top: 0;
+    padding: var(--padding-page);
+}
+
+.informs-main {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 300;
+    margin-bottom: 0;
+}
+
+.informs-main li {
+    flex-basis: 25%;
+    flex-grow: 1;
+    padding: .7rem;
+    background-color: rgba(232, 235, 238, 0.111);
+    margin-bottom: 2rem;
+    border-radius: 20px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, .2);
+    font-size: 1rem;
+}
+
+.informs-main li span {
+    color: var(--primary-color);
+    font-weight: 800;
+    margin-left: .6rem;
+}
+
+.informs .btn {
+    background-color: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: .3rem;
+    margin-top: 1rem;
+    width: 100px;
+    text-align: center;
+    border-radius: 20px;
+    transition: background-color .3s, color .3s;
+}
+
+.informs .btn:hover {
+    background-color: aliceblue;
+    color: black;
+}
+
+.grafic-section {
+    margin-bottom: 2rem;
+}
+
+.graficos {
+    margin-bottom: 2rem;
+}
+
+.graficos img {
+    max-width: 100%;
+}
+
+@media (min-width: 768px) {
+    .layout-page {
+        display: grid;
+        grid-template-columns: minmax(220px, 260px) 1fr;
+        grid-template-rows: auto 1fr;
+        padding: 0;
+    }
+
+    .header {
+        grid-column: 2 / 4;
+    }
+
+    .nav {
+        grid-column: 1 / 2;
+        grid-row: 1 / 3;
+        position: sticky;
+        top: 0;
+        height: 100vh;
+    }
+
+    .main {
+        grid-column: 2 / -1;
+        background-color: rgb(225, 228, 231);
+    }
+
+    .title-page-mobile {
+        display: none;
+    }
+
+    .content-nav1 .title-page {
+        display: block;
+        font-family: "Sekuya", sans-serif;
+        font-size: .8rem;
+        margin: 0;
+        padding-top: 1rem;
+        color: var(--primary-color);
+    }
+
+    .container-header {
+        padding: .6rem 2rem .4rem;
+    }
+
+    .user-settings {
+        display: block;
+        display: flex;
+        gap: 3rem;
+    }
+
+    .user-settings a {
+        color: black;
+        text-decoration: none;
+        font-size: .8rem;
+        transition: color .3s;
+    }
+
+    .user-settings a:hover {
+        color: var(--primary-color);
+    }
+
+    .perfil {
+        display: block;
+    }
+
+    .perfil p {
+        margin: 0;
+        font-size: .8rem;
+        font-weight: bold;
+    }
+
+    .perfil span {
+        font-size: .7rem;
+        font-weight: 700;
+        color: rgba(0, 0, 0, 0.317);
+        margin-top: .2rem;
+    }
+
+    .user-settings-mobile {
+        display: none;
+    }
+
+    .content-nav2 {
+        display: block;
+    }
+
+    .content-nav2 a {
+        display: block;
+        font-size: .8rem;
+        padding-bottom: 2rem;
+        color: black;
+        text-align: center;
+        text-transform: uppercase;
+        text-decoration: none;
+        transition: color .3s;
+    }
+
+    .content-nav2 a:hover {
+        color: var(--primary-color);
+    }
+
+    .sidebar {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .menu {
+        background: none;
+        display: flex;
+        flex-direction: column;
+        padding: 0 0 1rem;
+        margin-top: 3rem;
+        border-radius: 0;
+    }
+
+    .menu-item {
+        flex-grow: 1;
+    }
+
+    .menu-item a {
+        color: black;
+        font-size: .8rem;
+    }
+
+    .menu li a i {
+        display: inline-block;
+        margin-right: .3rem;
+    }
+
+    .content-nav1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.23);
+    }
+
+    .informs {
+        display: flex;
+        flex-direction: row;   
+        justify-content: space-evenly;
+        background-color: white;
+        padding: .5rem;
+    }
+
+    .informs-main {
+        display: flex;
+        flex-wrap: nowrap;
+        margin-top: 0;
+    }
+
+    .informs-main li {
+        background-color: transparent;
+        box-shadow: 0px 0px 0px transparent;
+        margin-bottom: 0;
+        margin-right: 3rem;
+        font-size: .8rem;
+        border-right: 1px solid black;
+        border-radius: 0;
+    }
+
+    .informs-main li span {
+        margin-right: 3rem;
+    }
+
+    .graficos {
+        margin-bottom: 0rem;
+    }
+
+    .main section {
+        margin-top: 0rem;
+    }
+
+    .main {
+        padding: 2rem;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: min-content;
+        gap: 1rem;
+    }
+
+    .gridItem:nth-child(1) {
+        grid-column: 1 / -1;
+    }
+    .gridItem:nth-child(2) {
+        grid-column: 1 / -1;
+    }
+
+    .informs .btn {
+        margin: 0;
+        font-size: .7rem;
+    }
+}
+
+
+
+
+
+
+
+
